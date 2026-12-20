@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 pg*.png
 PANGAN-AI.html
+.vercel
