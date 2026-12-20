@@ -35,6 +35,7 @@ jobs:
       - name: Validate and build
         run: |
           npm test
+          node preview.cjs
           npm run build
           node portable.cjs
       - name: Publish only validated data

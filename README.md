@@ -47,3 +47,5 @@ Pada 5 dari 27 pasangan komoditas dan horizon (7, 14, 30 hari), MAE AI terpilih 
 
 ## Pembaruan mingguan
 GitHub Actions dijadwalkan setiap Jumat pukul 21.15 WIB. Setelah pengambilan data, pelatihan, pengujian, dan build berhasil, workflow memperbarui public/prices.json pada main bila berubah. Situs produksi membaca snapshot dari GitHub ketika dibuka, dengan salinan bawaan sebagai cadangan jika jaringan gagal. Muat ulang untuk melihat tanggal data terbaru. Jadwal dan cache dapat menyebabkan jeda. Folder raw di repo berisi arsip awal, jalankan fetch.py untuk data baru. Offline HTML tersedia di artefak workflow selama 14 hari.
+
+Grafik portofolio memakai public/portfolio.json. Perintah node preview.cjs mengekspor 45 tanggal laporan terakhir cabai rawit merah nasional dan titik proyeksi hingga hari ke-14. Workflow menerbitkan kedua JSON dalam satu commit setelah validasi.
