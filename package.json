@@ -1,0 +1,26 @@
+{
+  "name": "pangan-ai",
+  "version": "1.0.0",
+  "description": "Prediksi harga pangan Indonesia",
+  "scripts": {
+    "test": "node test.cjs",
+    "dev": "vite --port 5187",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Muhammad Rasya Samrid Pratama",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}

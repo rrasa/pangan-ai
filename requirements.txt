@@ -1,0 +1,6 @@
+numpy==2.4.0
+pandas==2.3.3
+requests>=2.32
+lightgbm==4.7.0
+xgboost==3.4.1
+scikit-learn==1.8.0
