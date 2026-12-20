@@ -41,7 +41,7 @@ jobs:
       - name: Publish only validated data
         run: |
           node -e "let d=require('./public/prices.json'),prev=JSON.parse(require('child_process').execSync('git show HEAD:public/prices.json',{maxBuffer:20000000})); if(d.dates.at(-1)<prev.dates.at(-1)||Object.keys(d.data).length<240)throw Error('Incomplete or older PIHPS snapshot')"
-          git add -- public/prices.json
+          git add -- public/prices.json public/portfolio.json
           if git diff --cached --quiet; then echo 'Snapshot unchanged'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
