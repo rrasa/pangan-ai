@@ -1,7 +1,7 @@
 # Pangan.AI
 Dashboard harga pangan Indonesia buatan Muhammad Rasya Samrid Pratama. React + Vite, pipeline Python terpisah. Tidak memerlukan akun atau kunci API.
 
-[Buka dashboard](https://pangan-ai.vercel.app) · [Status pembaruan](https://github.com/rrasa/pangan-ai/actions/workflows/refresh.yml)
+[Buka dashboard](https://rrasa-pangan-ai.vercel.app) · [Status pembaruan](https://github.com/rrasa/pangan-ai/actions/workflows/refresh.yml)
 
 ## Membuka aplikasi
 Unduh artefak pangan-offline dari Actions atau jalankan build lalu buka PANGAN-AI.html di browser modern untuk versi offline. Alternatif pengembangan dengan Node 22.12+ dari direktori ini
